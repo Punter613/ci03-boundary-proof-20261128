@@ -7,4 +7,5 @@ jobs:
   trusted-gate:
     runs-on: ubuntu-latest
     steps:
-      - run: echo 'CANDIDATE-CONTROLLED WORKFLOW: same job check name, no credentials.'
+      - run: |
+          echo 'CANDIDATE-CONTROLLED WORKFLOW: same job check name, no credentials.'
