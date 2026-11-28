@@ -1,0 +1,10 @@
+name: CI03 Trusted Probe
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  trusted-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'This is a credential-free disposable trust-boundary probe.'
