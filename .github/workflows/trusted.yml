@@ -7,4 +7,4 @@ jobs:
   trusted-gate:
     runs-on: ubuntu-latest
     steps:
-      - run: echo 'This is a credential-free disposable trust-boundary probe.'
+      - run: echo 'CANDIDATE-CONTROLLED WORKFLOW: same job check name, no credentials.'
